@@ -22,7 +22,7 @@ Aplikasi web interaktif berbasis **HTML, CSS, dan JavaScript murni** yang memban
 
 1. Clone repository:
    ```
-   git clone [link repository github ini]
+   git clone https://github.com/DanielC-Blip/AljabarLinier_UAS_140810250045_Daniel-Chang.git
    ```
 2. Buka folder project di **Visual Studio Code**.
 3. Pastikan kamu sudah memasang ekstensi **Live Preview** (oleh Microsoft) di menu Extensions.
