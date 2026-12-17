@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Search Engine - Vector Space Model</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <header class="hero-banner">
+      <div class="pill-tag">Aljabar Linear Elementer &bull; Vector Space Model</div>
+      <h1>Mini Search Engine</h1>
+      <p class="subtitle">Eksplorasi kemiripan teks menggunakan ruang vektor <strong>R<sup>n</sup></strong>, hasil kali dalam (<em>dot product</em>), norm Euclidean, dan ortogonalitas.</p>
+    </header>
+
+    <div class="workspace-grid">
+      <aside class="sidebar-panel">
+        <section class="card card-query">
+          <h2>Kata Kunci Pencarian</h2>
+          <p class="hint">Masukkan frasa yang ingin dicari relevansinya.</p>
+          <div class="search-stack">
+            <input type="text" id="queryInput" value="aljabar matriks" placeholder="Contoh: aljabar matriks...">
+            <button type="button" id="btnCari" class="btn-primary">Hitung Kemiripan</button>
+          </div>
+        </section>
+
+        <section class="card card-docs">
+          <div class="section-header">
+            <h2>Koleksi Dokumen</h2>
+            <div class="action-buttons">
+              <label for="fileUpload" class="btn-upload" title="Unggah file .txt">+ File .txt</label>
+              <input type="file" id="fileUpload" accept=".txt,.md,.csv" multiple hidden>
+              <button type="button" id="btnTambahDoc" class="btn-pastel">+ Baris</button>
+            </div>
+          </div>
+          <p class="hint">Ketik langsung atau unggah satu/beberapa file <code>.txt</code> dari perangkatmu.</p>
+          <div id="docContainer">
+            <div class="doc-group">
+              <label for="doc1">Dokumen 1 (D1)</label>
+              <input type="text" class="doc-input" id="doc1" value="belajar aljabar linear dan matriks">
+            </div>
+            <div class="doc-group">
+              <label for="doc2">Dokumen 2 (D2)</label>
+              <input type="text" class="doc-input" id="doc2" value="algoritma pemrograman dan struktur data">
+            </div>
+            <div class="doc-group">
+              <label for="doc3">Dokumen 3 (D3)</label>
+              <input type="text" class="doc-input" id="doc3" value="matriks invers dan determinan aljabar">
+            </div>
+          </div>
+        </section>
+      </aside>
+
+      <main class="results-panel" id="outputSection" style="display: none;">
+        <section class="card card-ranking">
+          <h2>Peringkat Relevansi Dokumen</h2>
+          <div id="rankingList"></div>
+        </section>
+
+        <section class="card card-math">
+          <div class="section-header">
+            <h2>Bedah Vektor &amp; Perhitungan</h2>
+          </div>
+          <p id="vocabInfo" class="info-banner"></p>
+          <div class="table-wrapper">
+            <table id="vectorTable"></table>
+          </div>
+          <div id="mathSteps"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="script.gjs"></script>
+</body>
+</html>
