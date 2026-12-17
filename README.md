@@ -1,5 +1,4 @@
 # AljabarLinier_UAS_140810250045_Daniel-Chang
-Mini search Engine
 
 # Mini Search Engine (Vector Space Model & Cosine Similarity)
 
